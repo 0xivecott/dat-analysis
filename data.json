@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T08:54:57.889Z",
-  "dataFetchedAt": "2026-11-29T08:54:57.873Z",
+  "generatedAt": "2026-11-30T10:00:17.585Z",
+  "dataFetchedAt": "2026-11-30T10:00:17.572Z",
   "prices": {
-    "btc": 58728,
-    "eth": 1626.77,
-    "sol": 69.93
+    "btc": 59220,
+    "eth": 1648.28,
+    "sol": 71.19
   },
   "circulatingSupply": {
     "btc": 20999136.6551554,
@@ -13,16 +13,16 @@
   },
   "marketData": {
     "btc": {
-      "marketCap": 1181305778097.9048,
-      "volume24h": 12909916422.843172
+      "marketCap": 1191406164129.4756,
+      "volume24h": 25607686771.63286
     },
     "eth": {
-      "marketCap": 198892516824.009,
-      "volume24h": 5935975734.837906
+      "marketCap": 201531777727.024,
+      "volume24h": 9127157130.393238
     },
     "sol": {
-      "marketCap": 41434179680.88809,
-      "volume24h": 1431977994.3562648
+      "marketCap": 42182847870.07343,
+      "volume24h": 2204509167.8680253
     }
   },
   "companies": [
@@ -35,17 +35,17 @@
         "btc": {
           "quantity": 851305,
           "entryValueUsd": 64227496490,
-          "currentValueUsd": 49995440040,
+          "currentValueUsd": 50414282100,
           "avgCost": 75445.92888565203,
           "percentOfCirculating": 4.054,
-          "unrealizedUsd": -14232056450,
-          "unrealizedPct": -22.15882173177322
+          "unrealizedUsd": -13813214390,
+          "unrealizedPct": -21.506699069534292
         }
       },
-      "totalCurrentValueUsd": 49995440040,
+      "totalCurrentValueUsd": 50414282100,
       "totalEntryValueUsd": 64227496490,
-      "totalUnrealizedPnlUsd": -14232056450,
-      "totalUnrealizedPnlPct": -22.15882173177322,
+      "totalUnrealizedPnlUsd": -13813214390,
+      "totalUnrealizedPnlPct": -21.506699069534292,
       "debt": {
         "totalDebtUsd": 6713750000,
         "convertibleNotesUsd": 6713750000,
@@ -100,12 +100,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 7886.421435325765,
-        "bufferPct": 86.57127531105135,
-        "currentPrice": 58728,
+        "bufferPct": 86.68284121018952,
+        "currentPrice": 59220,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 387.0588348520468,
+        "daysToExit": 196.92088821731463,
         "level": 3,
         "label": "> 30 days"
       },
@@ -134,7 +134,7 @@
         "btc": {
           "quantity": 198,
           "entryValueUsd": 0,
-          "currentValueUsd": 11628144,
+          "currentValueUsd": 11725560,
           "avgCost": null,
           "percentOfCirculating": 0.001,
           "unrealizedUsd": null,
@@ -143,14 +143,14 @@
         "eth": {
           "quantity": 6085564,
           "entryValueUsd": 0,
-          "currentValueUsd": 9899812948.28,
+          "currentValueUsd": 10030713429.92,
           "avgCost": null,
           "percentOfCirculating": 4.977,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 9911441092.28,
+      "totalCurrentValueUsd": 10042438989.92,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -169,7 +169,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 166.78881011942676,
+        "daysToExit": 109.89148172042817,
         "level": 3,
         "label": "> 30 days"
       },
@@ -198,17 +198,17 @@
         "btc": {
           "quantity": 44000,
           "entryValueUsd": 3896249023.48,
-          "currentValueUsd": 2584032000,
+          "currentValueUsd": 2605680000,
           "avgCost": 88551.11417,
           "percentOfCirculating": 0.21,
-          "unrealizedUsd": -1312217023.48,
-          "unrealizedPct": -33.67898241545073
+          "unrealizedUsd": -1290569023.48,
+          "unrealizedPct": -33.12337111161614
         }
       },
-      "totalCurrentValueUsd": 2584032000,
+      "totalCurrentValueUsd": 2605680000,
       "totalEntryValueUsd": 3896249023.48,
-      "totalUnrealizedPnlUsd": -1312217023.48,
-      "totalUnrealizedPnlPct": -33.67898241545073,
+      "totalUnrealizedPnlUsd": -1290569023.48,
+      "totalUnrealizedPnlPct": -33.12337111161614,
       "debt": {
         "totalDebtUsd": 690000000,
         "convertibleNotesUsd": 690000000,
@@ -228,12 +228,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 15681.818181818182,
-        "bufferPct": 73.29754430285693,
-        "currentPrice": 58728,
+        "bufferPct": 73.51938841300543,
+        "currentPrice": 59220,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 20.005272767680278,
+        "daysToExit": 10.177925751125443,
         "level": 2,
         "label": "7-30 days"
       },
@@ -262,14 +262,14 @@
         "btc": {
           "quantity": 43514,
           "entryValueUsd": 0,
-          "currentValueUsd": 2555490192,
+          "currentValueUsd": 2576899080,
           "avgCost": null,
           "percentOfCirculating": 0.207,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 2555490192,
+      "totalCurrentValueUsd": 2576899080,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -288,7 +288,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 19.784305436655448,
+        "daysToExit": 10.065505934874373,
         "level": 2,
         "label": "7-30 days"
       },
@@ -309,88 +309,6 @@
       "recentChange": null
     },
     {
-      "name": "Galaxy Digital",
-      "symbol": "GLXY.US",
-      "country": "US",
-      "primaryCoin": "BTC",
-      "holdings": {
-        "btc": {
-          "quantity": 21084,
-          "entryValueUsd": 1307858000,
-          "currentValueUsd": 1238221152,
-          "avgCost": 62030.82906469361,
-          "percentOfCirculating": 0.1,
-          "unrealizedUsd": -69636848,
-          "unrealizedPct": -5.324496084437301
-        },
-        "eth": {
-          "quantity": 97764,
-          "entryValueUsd": 158183000,
-          "currentValueUsd": 159039542.28,
-          "avgCost": 1618.0086739495111,
-          "percentOfCirculating": 0.08,
-          "unrealizedUsd": 856542.2800000012,
-          "unrealizedPct": 0.5414882003755151
-        },
-        "sol": {
-          "quantity": 760835,
-          "entryValueUsd": 96870000,
-          "currentValueUsd": 53205191.550000004,
-          "avgCost": 127.3206411376974,
-          "percentOfCirculating": 0.128,
-          "unrealizedUsd": -43664808.449999996,
-          "unrealizedPct": -45.075677144626816
-        }
-      },
-      "totalCurrentValueUsd": 1450465885.83,
-      "totalEntryValueUsd": 1562911000,
-      "totalUnrealizedPnlUsd": -112445114.17000008,
-      "totalUnrealizedPnlPct": -7.194594840653119,
-      "debt": {
-        "totalDebtUsd": 500000000,
-        "convertibleNotesUsd": 0,
-        "otherDebtUsd": 500000000,
-        "hasLeverage": true,
-        "notes": [
-          {
-            "title": "Credit facility / corporate debt",
-            "notional": 500000000,
-            "maturity": "various",
-            "coupon": null,
-            "strikePrice": null
-          }
-        ],
-        "source": "Galaxy Digital financial reports. Diversified digital asset firm with trading desk.",
-        "asOfDate": "2024-Q4"
-      },
-      "bankruptcy": {
-        "bankruptcyPrice": 23714.665148928096,
-        "bufferPct": 59.61949130069457,
-        "currentPrice": 58728,
-        "coin": "btc"
-      },
-      "liquidityRisk": {
-        "daysToExit": 9.58616297804025,
-        "level": 2,
-        "label": "7-30 days"
-      },
-      "sellability": "restricted",
-      "lockStatus": "free",
-      "mnavPremium": 0.9,
-      "risk": {
-        "total": 6,
-        "level": "medium",
-        "breakdown": {
-          "leverage": 2,
-          "concentration": 2,
-          "liquidity": 2,
-          "reflexivity": 0
-        }
-      },
-      "notes": "Diversified crypto firm (trading, lending, mining, investments). Multi-asset holdings. Not a pure treasury play.",
-      "recentChange": null
-    },
-    {
       "name": "SharpLink Gaming",
       "symbol": "SBET.US",
       "country": "US",
@@ -399,14 +317,14 @@
         "eth": {
           "quantity": 888938,
           "entryValueUsd": 0,
-          "currentValueUsd": 1446097670.26,
+          "currentValueUsd": 1465218726.6399999,
           "avgCost": null,
           "percentOfCirculating": 0.727,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 1446097670.26,
+      "totalCurrentValueUsd": 1465218726.6399999,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -425,7 +343,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 24.36338050013819,
+        "daysToExit": 16.05220386764382,
         "level": 2,
         "label": "7-30 days"
       },
@@ -446,6 +364,88 @@
       "recentChange": null
     },
     {
+      "name": "Galaxy Digital",
+      "symbol": "GLXY.US",
+      "country": "US",
+      "primaryCoin": "BTC",
+      "holdings": {
+        "btc": {
+          "quantity": 21084,
+          "entryValueUsd": 1307858000,
+          "currentValueUsd": 1248594480,
+          "avgCost": 62030.82906469361,
+          "percentOfCirculating": 0.1,
+          "unrealizedUsd": -59263520,
+          "unrealizedPct": -4.5313420875966655
+        },
+        "eth": {
+          "quantity": 97764,
+          "entryValueUsd": 158183000,
+          "currentValueUsd": 161142445.92,
+          "avgCost": 1618.0086739495111,
+          "percentOfCirculating": 0.08,
+          "unrealizedUsd": 2959445.919999987,
+          "unrealizedPct": 1.8709001093669908
+        },
+        "sol": {
+          "quantity": 760835,
+          "entryValueUsd": 96870000,
+          "currentValueUsd": 54163843.65,
+          "avgCost": 127.3206411376974,
+          "percentOfCirculating": 0.128,
+          "unrealizedUsd": -42706156.35,
+          "unrealizedPct": -44.08604970579127
+        }
+      },
+      "totalCurrentValueUsd": 1463900769.5700002,
+      "totalEntryValueUsd": 1562911000,
+      "totalUnrealizedPnlUsd": -99010230.42999983,
+      "totalUnrealizedPnlPct": -6.334988392173312,
+      "debt": {
+        "totalDebtUsd": 500000000,
+        "convertibleNotesUsd": 0,
+        "otherDebtUsd": 500000000,
+        "hasLeverage": true,
+        "notes": [
+          {
+            "title": "Credit facility / corporate debt",
+            "notional": 500000000,
+            "maturity": "various",
+            "coupon": null,
+            "strikePrice": null
+          }
+        ],
+        "source": "Galaxy Digital financial reports. Diversified digital asset firm with trading desk.",
+        "asOfDate": "2024-Q4"
+      },
+      "bankruptcy": {
+        "bankruptcyPrice": 23714.665148928096,
+        "bufferPct": 59.95497273061788,
+        "currentPrice": 59220,
+        "coin": "btc"
+      },
+      "liquidityRisk": {
+        "daysToExit": 4.877076966743836,
+        "level": 1,
+        "label": "1-7 days"
+      },
+      "sellability": "free",
+      "lockStatus": "free",
+      "mnavPremium": 0.9,
+      "risk": {
+        "total": 5,
+        "level": "medium",
+        "breakdown": {
+          "leverage": 2,
+          "concentration": 2,
+          "liquidity": 1,
+          "reflexivity": 0
+        }
+      },
+      "notes": "Diversified crypto firm (trading, lending, mining, investments). Multi-asset holdings. Not a pure treasury play.",
+      "recentChange": null
+    },
+    {
       "name": "Coinbase Global",
       "symbol": "COIN.US",
       "country": "US",
@@ -454,26 +454,26 @@
         "btc": {
           "quantity": 17954,
           "entryValueUsd": 1258890000,
-          "currentValueUsd": 1054402512,
+          "currentValueUsd": 1063235880,
           "avgCost": 70117.52255764732,
           "percentOfCirculating": 0.085,
-          "unrealizedUsd": -204487488,
-          "unrealizedPct": -16.24347544265186
+          "unrealizedUsd": -195654120,
+          "unrealizedPct": -15.541796344398637
         },
         "eth": {
           "quantity": 152649,
           "entryValueUsd": 346292000,
-          "currentValueUsd": 248324813.73,
+          "currentValueUsd": 251608293.72,
           "avgCost": 2268.550727485932,
           "percentOfCirculating": 0.125,
-          "unrealizedUsd": -97967186.27000001,
-          "unrealizedPct": -28.2903405998406
+          "unrealizedUsd": -94683706.28,
+          "unrealizedPct": -27.342158143994087
         }
       },
-      "totalCurrentValueUsd": 1302727325.73,
+      "totalCurrentValueUsd": 1314844173.72,
       "totalEntryValueUsd": 1605182000,
-      "totalUnrealizedPnlUsd": -302454674.27,
-      "totalUnrealizedPnlPct": -18.842391346900225,
+      "totalUnrealizedPnlUsd": -290337826.28,
+      "totalUnrealizedPnlPct": -18.08753314452816,
       "debt": {
         "totalDebtUsd": 4300000000,
         "convertibleNotesUsd": 1300000000,
@@ -504,20 +504,20 @@
         "reason": "Debt exceeds crypto holdings 3x+ (company has non-crypto revenue)"
       },
       "liquidityRisk": {
-        "daysToExit": 8.163060619793903,
-        "level": 2,
-        "label": "7-30 days"
+        "daysToExit": 4.1530563394478675,
+        "level": 1,
+        "label": "1-7 days"
       },
-      "sellability": "restricted",
+      "sellability": "free",
       "lockStatus": "free",
       "mnavPremium": null,
       "risk": {
-        "total": 8,
+        "total": 7,
         "level": "high",
         "breakdown": {
           "leverage": 3,
           "concentration": 2,
-          "liquidity": 2,
+          "liquidity": 1,
           "reflexivity": 1
         }
       },
@@ -533,14 +533,14 @@
         "btc": {
           "quantity": 20415,
           "entryValueUsd": 0,
-          "currentValueUsd": 1198932120,
+          "currentValueUsd": 1208976300,
           "avgCost": null,
           "percentOfCirculating": 0.097,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 1198932120,
+      "totalCurrentValueUsd": 1208976300,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -570,25 +570,25 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 66127.84717119765,
-        "bufferPct": -12.600202920579019,
-        "currentPrice": 58728,
+        "bufferPct": -11.664719978381704,
+        "currentPrice": 59220,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 9.281991898913475,
-        "level": 2,
-        "label": "7-30 days"
+        "daysToExit": 4.722326232027862,
+        "level": 1,
+        "label": "1-7 days"
       },
-      "sellability": "restricted",
+      "sellability": "free",
       "lockStatus": "free",
       "mnavPremium": 1.3,
       "risk": {
-        "total": 9,
+        "total": 8,
         "level": "high",
         "breakdown": {
           "leverage": 3,
           "concentration": 3,
-          "liquidity": 2,
+          "liquidity": 1,
           "reflexivity": 1
         }
       },
@@ -604,14 +604,14 @@
         "btc": {
           "quantity": 13470,
           "entryValueUsd": 0,
-          "currentValueUsd": 791066160,
+          "currentValueUsd": 797693400,
           "avgCost": null,
           "percentOfCirculating": 0.064,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 791066160,
+      "totalCurrentValueUsd": 797693400,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -634,12 +634,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 40831.47735708983,
-        "bufferPct": 30.473577582941985,
-        "currentPrice": 58728,
+        "bufferPct": 31.05120338215158,
+        "currentPrice": 59220,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 6.124341458651212,
+        "daysToExit": 3.1158331788104476,
         "level": 1,
         "label": "1-7 days"
       },
@@ -668,26 +668,26 @@
         "btc": {
           "quantity": 3.9999999999999996,
           "entryValueUsd": 348410,
-          "currentValueUsd": 234911.99999999997,
+          "currentValueUsd": 236879.99999999997,
           "avgCost": 87102.50000000001,
           "percentOfCirculating": 0,
-          "unrealizedUsd": -113498.00000000003,
-          "unrealizedPct": -32.57598806004421
+          "unrealizedUsd": -111530.00000000003,
+          "unrealizedPct": -32.011136304928115
         },
         "eth": {
           "quantity": 128636.75,
           "entryValueUsd": 450300476,
-          "currentValueUsd": 209262405.79749998,
+          "currentValueUsd": 212029382.29,
           "avgCost": 3500.558557332955,
           "percentOfCirculating": 0.105,
-          "unrealizedUsd": -241038070.20250002,
-          "unrealizedPct": -53.528273463894806
+          "unrealizedUsd": -238271093.71,
+          "unrealizedPct": -52.913800097781824
         }
       },
-      "totalCurrentValueUsd": 209497317.79749998,
+      "totalCurrentValueUsd": 212266262.29,
       "totalEntryValueUsd": 450648886,
-      "totalUnrealizedPnlUsd": -241151568.20250002,
-      "totalUnrealizedPnlPct": -53.512074631534766,
+      "totalUnrealizedPnlUsd": -238382623.71,
+      "totalUnrealizedPnlPct": -52.89763962935881,
       "debt": {
         "totalDebtUsd": 0,
         "convertibleNotesUsd": 0,
@@ -703,7 +703,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 3.5255845588231707,
+        "daysToExit": 2.322887913297812,
         "level": 1,
         "label": "1-7 days"
       },
@@ -732,14 +732,14 @@
         "sol": {
           "quantity": 2600948,
           "entryValueUsd": 0,
-          "currentValueUsd": 181884293.64000002,
+          "currentValueUsd": 185161488.12,
           "avgCost": null,
           "percentOfCirculating": 0.439,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 181884293.64000002,
+      "totalCurrentValueUsd": 185161488.12,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -758,7 +758,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 12.693177046915894,
+        "daysToExit": 8.412333683977659,
         "level": 2,
         "label": "7-30 days"
       },
@@ -787,17 +787,17 @@
         "sol": {
           "quantity": 2173204,
           "entryValueUsd": 325341218,
-          "currentValueUsd": 151972155.72000003,
+          "currentValueUsd": 154710392.76,
           "avgCost": 149.7057883199184,
           "percentOfCirculating": 0.367,
-          "unrealizedUsd": -173369062.27999997,
-          "unrealizedPct": -53.28837930397125
+          "unrealizedUsd": -170630825.24,
+          "unrealizedPct": -52.446728480619385
         }
       },
-      "totalCurrentValueUsd": 151972155.72000003,
+      "totalCurrentValueUsd": 154710392.76,
       "totalEntryValueUsd": 325341218,
-      "totalUnrealizedPnlUsd": -173369062.27999997,
-      "totalUnrealizedPnlPct": -53.28837930397125,
+      "totalUnrealizedPnlUsd": -170630825.24,
+      "totalUnrealizedPnlPct": -52.446728480619385,
       "debt": {
         "totalDebtUsd": 0,
         "convertibleNotesUsd": 0,
@@ -813,7 +813,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 10.605695742885212,
+        "daysToExit": 7.028866863680084,
         "level": 2,
         "label": "7-30 days"
       },
@@ -842,14 +842,14 @@
         "btc": {
           "quantity": 2418,
           "entryValueUsd": 0,
-          "currentValueUsd": 142004304,
+          "currentValueUsd": 143193960,
           "avgCost": null,
           "percentOfCirculating": 0.012,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 142004304,
+      "totalCurrentValueUsd": 143193960,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -876,20 +876,20 @@
         "reason": "Debt exceeds crypto holdings 3x+ (company has non-crypto revenue)"
       },
       "liquidityRisk": {
-        "daysToExit": 1.0993806716420662,
-        "level": 1,
-        "label": "1-7 days"
+        "daysToExit": 0.5593232833232118,
+        "level": 0,
+        "label": "< 1 day"
       },
       "sellability": "free",
       "lockStatus": "free",
       "mnavPremium": 0.9,
       "risk": {
-        "total": 7,
-        "level": "high",
+        "total": 6,
+        "level": "medium",
         "breakdown": {
           "leverage": 3,
           "concentration": 3,
-          "liquidity": 1,
+          "liquidity": 0,
           "reflexivity": 0
         }
       },
@@ -905,14 +905,14 @@
         "sol": {
           "quantity": 533040,
           "entryValueUsd": 0,
-          "currentValueUsd": 37275487.2,
+          "currentValueUsd": 37947117.6,
           "avgCost": null,
           "percentOfCirculating": 0.09,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 37275487.2,
+      "totalCurrentValueUsd": 37947117.6,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -935,12 +935,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 46.90079543749062,
-        "bufferPct": 32.93179545618387,
-        "currentPrice": 69.93,
+        "bufferPct": 34.11884332421601,
+        "currentPrice": 71.19,
         "coin": "sol"
       },
       "liquidityRisk": {
-        "daysToExit": 2.601348082732929,
+        "daysToExit": 1.7240292181571688,
         "level": 1,
         "label": "1-7 days"
       },
@@ -1042,9 +1042,9 @@
     {
       "name": "MARA Holdings (Marathon Digital)",
       "symbol": "MARA.US",
-      "riskScore": 9,
+      "riskScore": 8,
       "riskLevel": "high",
-      "primaryReason": "高杠杆；单币种集中持仓；流动性受限"
+      "primaryReason": "高杠杆；单币种集中持仓"
     }
   ],
   "changeLog": [
