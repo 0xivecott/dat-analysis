@@ -8,7 +8,7 @@
         "btc": {
           "quantity": 853000,
           "entryValueUsd": 64323142680,
-          "currentValueUsd": 40806090056.26306,
+          "currentValueUsd": 42349279948.881325,
           "percentOfCirculating": 4.062
         }
       }
@@ -21,7 +21,7 @@
         "btc": {
           "quantity": 44035.14,
           "entryValueUsd": 3722815219.3832,
-          "currentValueUsd": 2106567278.405805,
+          "currentValueUsd": 2186232674.6168604,
           "percentOfCirculating": 0.21
         }
       }
@@ -34,7 +34,7 @@
         "btc": {
           "quantity": 44000,
           "entryValueUsd": 3896249023.48,
-          "currentValueUsd": 2104886239.713452,
+          "currentValueUsd": 2184488063.0138083,
           "percentOfCirculating": 0.21
         }
       }
@@ -47,19 +47,19 @@
         "btc": {
           "quantity": 21084,
           "entryValueUsd": 1307858000,
-          "currentValueUsd": 1008623215.4117824,
+          "currentValueUsd": 1046766961.8314348,
           "percentOfCirculating": 0.1
         },
         "eth": {
           "quantity": 97764,
           "entryValueUsd": 158183000,
-          "currentValueUsd": 142487521.6262003,
+          "currentValueUsd": 143901594.2448741,
           "percentOfCirculating": 0.08
         },
         "sol": {
           "quantity": 760835,
           "entryValueUsd": 96870000,
-          "currentValueUsd": 45779663.518071055,
+          "currentValueUsd": 47074887.08003186,
           "percentOfCirculating": 0.128
         }
       }
@@ -72,7 +72,7 @@
         "btc": {
           "quantity": 20415,
           "entryValueUsd": 0,
-          "currentValueUsd": 976619376.9034119,
+          "currentValueUsd": 1013552813.7824295,
           "percentOfCirculating": 0.097
         }
       }
@@ -85,13 +85,13 @@
         "btc": {
           "quantity": 17954,
           "entryValueUsd": 1258890000,
-          "currentValueUsd": 858889262.4503481,
+          "currentValueUsd": 891370424.621589,
           "percentOfCirculating": 0.085
         },
         "eth": {
           "quantity": 152649,
           "entryValueUsd": 346292000,
-          "currentValueUsd": 222480439.51472777,
+          "currentValueUsd": 224688376.7019126,
           "percentOfCirculating": 0.125
         }
       }
@@ -104,7 +104,7 @@
         "btc": {
           "quantity": 13470,
           "entryValueUsd": 0,
-          "currentValueUsd": 644382219.2940954,
+          "currentValueUsd": 668751232.0180908,
           "percentOfCirculating": 0.064
         }
       }
@@ -117,7 +117,7 @@
         "btc": {
           "quantity": 2418,
           "entryValueUsd": 0,
-          "currentValueUsd": 115673066.53698017,
+          "currentValueUsd": 120047548.55380428,
           "percentOfCirculating": 0.012
         }
       }
@@ -130,13 +130,13 @@
         "btc": {
           "quantity": 198,
           "entryValueUsd": 0,
-          "currentValueUsd": 9471988.078710534,
+          "currentValueUsd": 9830196.283562137,
           "percentOfCirculating": 0.001
         },
         "eth": {
           "quantity": 6101827,
           "entryValueUsd": 0,
-          "currentValueUsd": 8893193881.406578,
+          "currentValueUsd": 8981451588.584932,
           "percentOfCirculating": 4.99
         }
       }
@@ -149,13 +149,13 @@
         "btc": {
           "quantity": 3.9999999999999996,
           "entryValueUsd": 348410,
-          "currentValueUsd": 191353.2945194047,
+          "currentValueUsd": 198589.82391034617,
           "percentOfCirculating": 0
         },
         "eth": {
           "quantity": 128636.75,
           "entryValueUsd": 450300476,
-          "currentValueUsd": 187483446.84698987,
+          "currentValueUsd": 189344067.3814421,
           "percentOfCirculating": 0.105
         }
       }
@@ -181,7 +181,7 @@
         "eth": {
           "quantity": 888938,
           "entryValueUsd": 0,
-          "currentValueUsd": 1295595234.4354897,
+          "currentValueUsd": 1308452962.0806215,
           "percentOfCirculating": 0.727
         }
       }
@@ -194,7 +194,7 @@
         "sol": {
           "quantity": 2600948,
           "entryValueUsd": 0,
-          "currentValueUsd": 156499798.60022196,
+          "currentValueUsd": 160927577.46559334,
           "percentOfCirculating": 0.438
         }
       }
@@ -207,7 +207,7 @@
         "sol": {
           "quantity": 2173204,
           "entryValueUsd": 325341218,
-          "currentValueUsd": 130762317.55390602,
+          "currentValueUsd": 134461917.36956576,
           "percentOfCirculating": 0.366
         }
       }
@@ -220,29 +220,29 @@
         "sol": {
           "quantity": 533040,
           "entryValueUsd": 0,
-          "currentValueUsd": 32073172.03029907,
+          "currentValueUsd": 32980603.95373528,
           "percentOfCirculating": 0.09
         }
       }
     }
   },
   "prices": {
-    "btc": 47799,
-    "eth": 1457.26,
-    "sol": 60.17
+    "btc": 49598,
+    "eth": 1471.89,
+    "sol": 61.82
   },
   "marketData": {
     "btc": {
-      "marketCap": 962061187166.9297,
-      "volume24h": 37817688428.00546
+      "marketCap": 998091542229.6232,
+      "volume24h": 32028129707.83962
     },
     "eth": {
-      "marketCap": 178260849961.20355,
-      "volume24h": 11873902444.232576
+      "marketCap": 180115541541.88788,
+      "volume24h": 11196033398.500189
     },
     "sol": {
-      "marketCap": 35733265314.093636,
-      "volume24h": 3271502247.5203643
+      "marketCap": 36735136556.18799,
+      "volume24h": 2974392076.796552
     }
   },
   "circulatingSupply": {
@@ -250,5 +250,5 @@
     "eth": 122281102.20440882,
     "sol": 593720680.2721089
   },
-  "fetchedAt": "2026-12-08T11:56:56.017Z"
+  "fetchedAt": "2026-12-09T12:59:31.524Z"
 }
