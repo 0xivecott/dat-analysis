@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T06:32:49.596Z",
-  "dataFetchedAt": "2026-12-19T06:32:49.583Z",
+  "generatedAt": "2026-12-20T06:41:40.749Z",
+  "dataFetchedAt": "2026-12-20T06:41:40.731Z",
   "prices": {
-    "btc": 46944,
-    "eth": 1563.08,
-    "sol": 60.12
+    "btc": 46598,
+    "eth": 1550.54,
+    "sol": 59.46
   },
   "circulatingSupply": {
     "btc": 21001476.377952754,
@@ -13,16 +13,16 @@
   },
   "marketData": {
     "btc": {
-      "marketCap": 944518404156.435,
-      "volume24h": 29168161262.873196
+      "marketCap": 937725427907.5272,
+      "volume24h": 15983358453.52538
     },
     "eth": {
-      "marketCap": 191202679901.83194,
-      "volume24h": 12413312419.862217
+      "marketCap": 189689177905.5039,
+      "volume24h": 6174895515.9815445
     },
     "sol": {
-      "marketCap": 35792228507.730705,
-      "volume24h": 3474104004.5330296
+      "marketCap": 35433549243.58852,
+      "volume24h": 1793851953.151001
     }
   },
   "companies": [
@@ -35,17 +35,17 @@
         "btc": {
           "quantity": 853500,
           "entryValueUsd": 64346937680,
-          "currentValueUsd": 40066704000,
+          "currentValueUsd": 39771393000,
           "avgCost": 75391.8426244874,
           "percentOfCirculating": 4.064,
-          "unrealizedUsd": -24280233680,
-          "unrealizedPct": -37.7333165421898
+          "unrealizedUsd": -24575544680,
+          "unrealizedPct": -38.192252135160196
         }
       },
-      "totalCurrentValueUsd": 40066704000,
+      "totalCurrentValueUsd": 39771393000,
       "totalEntryValueUsd": 64346937680,
-      "totalUnrealizedPnlUsd": -24280233680,
-      "totalUnrealizedPnlPct": -37.7333165421898,
+      "totalUnrealizedPnlUsd": -24575544680,
+      "totalUnrealizedPnlPct": -38.192252135160196,
       "debt": {
         "totalDebtUsd": 6713750000,
         "convertibleNotesUsd": 6713750000,
@@ -100,12 +100,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 7866.139425893381,
-        "bufferPct": 83.24356802595992,
-        "currentPrice": 46944,
+        "bufferPct": 83.1191479765368,
+        "currentPrice": 46598,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 137.34378186017742,
+        "daysToExit": 248.83132827733655,
         "level": 3,
         "label": "> 30 days"
       },
@@ -134,7 +134,7 @@
         "btc": {
           "quantity": 198,
           "entryValueUsd": 0,
-          "currentValueUsd": 9294912,
+          "currentValueUsd": 9226404,
           "avgCost": null,
           "percentOfCirculating": 0.001,
           "unrealizedUsd": null,
@@ -143,14 +143,14 @@
         "eth": {
           "quantity": 6109405,
           "entryValueUsd": 0,
-          "currentValueUsd": 9549488767.4,
+          "currentValueUsd": 9472876828.699999,
           "avgCost": null,
           "percentOfCirculating": 4.995,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 9558783679.4,
+      "totalCurrentValueUsd": 9482103232.699999,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -169,7 +169,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 76.86396691895393,
+        "daysToExit": 153.50440700168855,
         "level": 3,
         "label": "> 30 days"
       },
@@ -198,17 +198,17 @@
         "btc": {
           "quantity": 44035.14,
           "entryValueUsd": 3722815219.3832,
-          "currentValueUsd": 2067185612.16,
+          "currentValueUsd": 2051949453.72,
           "avgCost": 84541.91855375502,
           "percentOfCirculating": 0.21,
-          "unrealizedUsd": -1655629607.2232,
-          "unrealizedPct": -44.47251635275915
+          "unrealizedUsd": -1670865765.6632001,
+          "unrealizedPct": -44.881780781481574
         }
       },
-      "totalCurrentValueUsd": 2067185612.16,
+      "totalCurrentValueUsd": 2051949453.72,
       "totalEntryValueUsd": 3722815219.3832,
-      "totalUnrealizedPnlUsd": -1655629607.2232,
-      "totalUnrealizedPnlPct": -44.47251635275915,
+      "totalUnrealizedPnlUsd": -1670865765.6632001,
+      "totalUnrealizedPnlPct": -44.881780781481574,
       "debt": {
         "totalDebtUsd": null,
         "convertibleNotesUsd": null,
@@ -224,7 +224,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 7.086060529985206,
+        "daysToExit": 12.838104718311044,
         "level": 2,
         "label": "7-30 days"
       },
@@ -253,17 +253,17 @@
         "btc": {
           "quantity": 44000,
           "entryValueUsd": 3896249023.48,
-          "currentValueUsd": 2065536000,
+          "currentValueUsd": 2050312000,
           "avgCost": 88551.11417,
           "percentOfCirculating": 0.21,
-          "unrealizedUsd": -1830713023.48,
-          "unrealizedPct": -46.986550717050115
+          "unrealizedUsd": -1845937023.48,
+          "unrealizedPct": -47.37728549576306
         }
       },
-      "totalCurrentValueUsd": 2065536000,
+      "totalCurrentValueUsd": 2050312000,
       "totalEntryValueUsd": 3896249023.48,
-      "totalUnrealizedPnlUsd": -1830713023.48,
-      "totalUnrealizedPnlPct": -46.986550717050115,
+      "totalUnrealizedPnlUsd": -1845937023.48,
+      "totalUnrealizedPnlPct": -47.37728549576306,
       "debt": {
         "totalDebtUsd": 690000000,
         "convertibleNotesUsd": 690000000,
@@ -283,12 +283,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 15681.818181818182,
-        "bufferPct": 66.59462725413646,
-        "currentPrice": 46944,
+        "bufferPct": 66.34658530018845,
+        "currentPrice": 46598,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 7.08040586039579,
+        "daysToExit": 12.827859922908974,
         "level": 2,
         "label": "7-30 days"
       },
@@ -317,14 +317,14 @@
         "eth": {
           "quantity": 888938,
           "entryValueUsd": 0,
-          "currentValueUsd": 1389481209.04,
+          "currentValueUsd": 1378333926.52,
           "avgCost": null,
           "percentOfCirculating": 0.727,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 1389481209.04,
+      "totalCurrentValueUsd": 1378333926.52,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -343,7 +343,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 11.18395343327232,
+        "daysToExit": 22.335382995769148,
         "level": 2,
         "label": "7-30 days"
       },
@@ -372,35 +372,35 @@
         "btc": {
           "quantity": 21084,
           "entryValueUsd": 1307858000,
-          "currentValueUsd": 989767296,
+          "currentValueUsd": 982472232,
           "avgCost": 62030.82906469361,
           "percentOfCirculating": 0.1,
-          "unrealizedUsd": -318090704,
-          "unrealizedPct": -24.32150156974228
+          "unrealizedUsd": -325385768,
+          "unrealizedPct": -24.879288730122077
         },
         "eth": {
           "quantity": 97764,
           "entryValueUsd": 158183000,
-          "currentValueUsd": 152812953.12,
+          "currentValueUsd": 151586992.56,
           "avgCost": 1618.0086739495111,
           "percentOfCirculating": 0.08,
-          "unrealizedUsd": -5370046.879999995,
-          "unrealizedPct": -3.3948318593021978
+          "unrealizedUsd": -6596007.439999998,
+          "unrealizedPct": -4.169858606803511
         },
         "sol": {
           "quantity": 760835,
           "entryValueUsd": 96870000,
-          "currentValueUsd": 45741400.199999996,
+          "currentValueUsd": 45239249.1,
           "avgCost": 127.3206411376974,
           "percentOfCirculating": 0.128,
-          "unrealizedUsd": -51128599.800000004,
-          "unrealizedPct": -52.78063363270363
+          "unrealizedUsd": -51630750.9,
+          "unrealizedPct": -53.29900991018891
         }
       },
-      "totalCurrentValueUsd": 1188321649.32,
+      "totalCurrentValueUsd": 1179298473.6599998,
       "totalEntryValueUsd": 1562911000,
-      "totalUnrealizedPnlUsd": -374589350.68000007,
-      "totalUnrealizedPnlPct": -23.967414054926998,
+      "totalUnrealizedPnlUsd": -383612526.34000015,
+      "totalUnrealizedPnlPct": -24.544745435920547,
       "debt": {
         "totalDebtUsd": 500000000,
         "convertibleNotesUsd": 0,
@@ -420,12 +420,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 23714.665148928096,
-        "bufferPct": 49.48307526216749,
-        "currentPrice": 46944,
+        "bufferPct": 49.107976417597115,
+        "currentPrice": 46598,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 3.392801753649655,
+        "daysToExit": 6.1468772412412,
         "level": 1,
         "label": "1-7 days"
       },
@@ -454,26 +454,26 @@
         "btc": {
           "quantity": 17954,
           "entryValueUsd": 1258890000,
-          "currentValueUsd": 842832576,
+          "currentValueUsd": 836620492,
           "avgCost": 70117.52255764732,
           "percentOfCirculating": 0.085,
-          "unrealizedUsd": -416057424,
-          "unrealizedPct": -33.04954555203393
+          "unrealizedUsd": -422269508,
+          "unrealizedPct": -33.543002804057544
         },
         "eth": {
           "quantity": 152649,
           "entryValueUsd": 346292000,
-          "currentValueUsd": 238602598.92,
+          "currentValueUsd": 236688380.46,
           "avgCost": 2268.550727485932,
           "percentOfCirculating": 0.125,
-          "unrealizedUsd": -107689401.08000001,
-          "unrealizedPct": -31.097859921684595
+          "unrealizedUsd": -109603619.53999999,
+          "unrealizedPct": -31.650635746710865
         }
       },
-      "totalCurrentValueUsd": 1081435174.92,
+      "totalCurrentValueUsd": 1073308872.46,
       "totalEntryValueUsd": 1605182000,
-      "totalUnrealizedPnlUsd": -523746825.0799999,
-      "totalUnrealizedPnlPct": -32.628501009854325,
+      "totalUnrealizedPnlUsd": -531873127.53999996,
+      "totalUnrealizedPnlPct": -33.134755282578546,
       "debt": {
         "totalDebtUsd": 4300000000,
         "convertibleNotesUsd": 1300000000,
@@ -504,7 +504,7 @@
         "reason": "Debt exceeds crypto holdings 3x+ (company has non-crypto revenue)"
       },
       "liquidityRisk": {
-        "daysToExit": 2.8891274276715,
+        "daysToExit": 5.234349933088812,
         "level": 1,
         "label": "1-7 days"
       },
@@ -533,14 +533,14 @@
         "btc": {
           "quantity": 20415,
           "entryValueUsd": 0,
-          "currentValueUsd": 958361760,
+          "currentValueUsd": 951298170,
           "avgCost": null,
           "percentOfCirculating": 0.097,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 958361760,
+      "totalCurrentValueUsd": 951298170,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -570,12 +570,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 66127.84717119765,
-        "bufferPct": -40.865386782544405,
-        "currentPrice": 46944,
+        "bufferPct": -41.91134205587717,
+        "currentPrice": 46598,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 3.2851474009086377,
+        "daysToExit": 5.951835461958789,
         "level": 1,
         "label": "1-7 days"
       },
@@ -604,14 +604,14 @@
         "btc": {
           "quantity": 13470,
           "entryValueUsd": 0,
-          "currentValueUsd": 632335680,
+          "currentValueUsd": 627675060,
           "avgCost": null,
           "percentOfCirculating": 0.064,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 632335680,
+      "totalCurrentValueUsd": 627675060,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -634,12 +634,12 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 40831.47735708983,
-        "bufferPct": 13.020881567208095,
-        "currentPrice": 46944,
+        "bufferPct": 12.37504322698435,
+        "currentPrice": 46598,
         "coin": "btc"
       },
       "liquidityRisk": {
-        "daysToExit": 2.1675697031711656,
+        "daysToExit": 3.9270743900359975,
         "level": 1,
         "label": "1-7 days"
       },
@@ -668,26 +668,26 @@
         "btc": {
           "quantity": 3.9999999999999996,
           "entryValueUsd": 348410,
-          "currentValueUsd": 187775.99999999997,
+          "currentValueUsd": 186391.99999999997,
           "avgCost": 87102.50000000001,
           "percentOfCirculating": 0,
-          "unrealizedUsd": -160634.00000000003,
-          "unrealizedPct": -46.10487643867857
+          "unrealizedUsd": -162018.00000000003,
+          "unrealizedPct": -46.502109583536644
         },
         "eth": {
           "quantity": 128636.75,
           "entryValueUsd": 450300476,
-          "currentValueUsd": 201069531.19,
+          "currentValueUsd": 199456426.345,
           "avgCost": 3500.558557332955,
           "percentOfCirculating": 0.105,
-          "unrealizedUsd": -249230944.81,
-          "unrealizedPct": -55.34769739173006
+          "unrealizedUsd": -250844049.655,
+          "unrealizedPct": -55.70592593710694
         }
       },
-      "totalCurrentValueUsd": 201257307.19,
+      "totalCurrentValueUsd": 199642818.345,
       "totalEntryValueUsd": 450648886,
-      "totalUnrealizedPnlUsd": -249391578.81,
-      "totalUnrealizedPnlPct": -55.34055149311964,
+      "totalUnrealizedPnlUsd": -251006067.655,
+      "totalUnrealizedPnlPct": -55.69881019410753,
       "debt": {
         "totalDebtUsd": 0,
         "convertibleNotesUsd": 0,
@@ -703,7 +703,7 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 1.6184114323017949,
+        "daysToExit": 3.232116388973142,
         "level": 1,
         "label": "1-7 days"
       },
@@ -732,14 +732,14 @@
         "sol": {
           "quantity": 2600948,
           "entryValueUsd": 0,
-          "currentValueUsd": 156368993.76,
+          "currentValueUsd": 154652368.08,
           "avgCost": null,
           "percentOfCirculating": 0.437,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 156368993.76,
+      "totalCurrentValueUsd": 154652368.08,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -758,20 +758,20 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 4.497795498327241,
-        "level": 1,
-        "label": "1-7 days"
+        "daysToExit": 8.622511592882129,
+        "level": 2,
+        "label": "7-30 days"
       },
       "sellability": "restricted",
       "lockStatus": "restricted",
       "mnavPremium": null,
       "risk": {
-        "total": 5,
+        "total": 6,
         "level": "medium",
         "breakdown": {
           "leverage": 0,
           "concentration": 3,
-          "liquidity": 1,
+          "liquidity": 2,
           "reflexivity": 1
         }
       },
@@ -787,17 +787,17 @@
         "sol": {
           "quantity": 2173204,
           "entryValueUsd": 325341218,
-          "currentValueUsd": 130653024.47999999,
+          "currentValueUsd": 129218709.84,
           "avgCost": 149.7057883199184,
           "percentOfCirculating": 0.365,
-          "unrealizedUsd": -194688193.52,
-          "unrealizedPct": -59.841232142925094
+          "unrealizedUsd": -196122508.16,
+          "unrealizedPct": -60.28209685991893
         }
       },
-      "totalCurrentValueUsd": 130653024.47999999,
+      "totalCurrentValueUsd": 129218709.84,
       "totalEntryValueUsd": 325341218,
-      "totalUnrealizedPnlUsd": -194688193.52,
-      "totalUnrealizedPnlPct": -59.841232142925094,
+      "totalUnrealizedPnlUsd": -196122508.16,
+      "totalUnrealizedPnlPct": -60.28209685991893,
       "debt": {
         "totalDebtUsd": 0,
         "convertibleNotesUsd": 0,
@@ -813,20 +813,20 @@
         "reason": "No leverage / no forced liquidation price"
       },
       "liquidityRisk": {
-        "daysToExit": 3.758101726042486,
-        "level": 1,
-        "label": "1-7 days"
+        "daysToExit": 7.204479552723781,
+        "level": 2,
+        "label": "7-30 days"
       },
       "sellability": "restricted",
       "lockStatus": "restricted",
       "mnavPremium": 2,
       "risk": {
-        "total": 6,
-        "level": "medium",
+        "total": 7,
+        "level": "high",
         "breakdown": {
           "leverage": 0,
           "concentration": 3,
-          "liquidity": 1,
+          "liquidity": 2,
           "reflexivity": 2
         }
       },
@@ -842,14 +842,14 @@
         "btc": {
           "quantity": 2418,
           "entryValueUsd": 0,
-          "currentValueUsd": 113510592,
+          "currentValueUsd": 112673964,
           "avgCost": null,
           "percentOfCirculating": 0.012,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 113510592,
+      "totalCurrentValueUsd": 112673964,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -876,7 +876,7 @@
         "reason": "Debt exceeds crypto holdings 3x+ (company has non-crypto revenue)"
       },
       "liquidityRisk": {
-        "daysToExit": 0.38910048569175043,
+        "daysToExit": 0.7049492112180432,
         "level": 0,
         "label": "< 1 day"
       },
@@ -905,14 +905,14 @@
         "sol": {
           "quantity": 533040,
           "entryValueUsd": 0,
-          "currentValueUsd": 32046364.799999997,
+          "currentValueUsd": 31694558.400000002,
           "avgCost": null,
           "percentOfCirculating": 0.089,
           "unrealizedUsd": null,
           "unrealizedPct": null
         }
       },
-      "totalCurrentValueUsd": 32046364.799999997,
+      "totalCurrentValueUsd": 31694558.400000002,
       "totalEntryValueUsd": null,
       "totalUnrealizedPnlUsd": null,
       "totalUnrealizedPnlPct": null,
@@ -935,25 +935,25 @@
       },
       "bankruptcy": {
         "bankruptcyPrice": 46.90079543749062,
-        "bufferPct": 21.988031541100092,
-        "currentPrice": 60.12,
+        "bufferPct": 21.12210656325156,
+        "currentPrice": 59.46,
         "coin": "sol"
       },
       "liquidityRisk": {
-        "daysToExit": 0.9217811784120068,
-        "level": 0,
-        "label": "< 1 day"
+        "daysToExit": 1.7671032175460215,
+        "level": 1,
+        "label": "1-7 days"
       },
       "sellability": "restricted",
       "lockStatus": "restricted",
       "mnavPremium": 1.5,
       "risk": {
-        "total": 7,
+        "total": 8,
         "level": "high",
         "breakdown": {
           "leverage": 3,
           "concentration": 3,
-          "liquidity": 0,
+          "liquidity": 1,
           "reflexivity": 1
         }
       },
